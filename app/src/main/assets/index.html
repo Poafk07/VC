@@ -20,7 +20,7 @@ body{min-height:100vh;min-height:100svh;overflow-x:hidden;background:
  linear-gradient(145deg,#cbd8e8 10%,#e2eafa 55%,#d9e8ee 100%)}
 .screen{min-height:100vh;min-height:100svh;display:flex;justify-content:center;padding:45px 7.3vw 17px}
 .content{width:min(85.4vw,440px);display:flex;flex-direction:column;align-items:stretch}
-.brand{width:min(60vw,216px);aspect-ratio:1;border-radius:50%;margin:0 auto 44px;background:rgba(255,255,255,.68);box-shadow:0 0 0 10px rgba(255,255,255,.16);display:grid;place-items:center;flex:none}
+.brand{width:min(60vw,216px);aspect-ratio:1;border-radius:50%;margin:0 auto 44px;background:rgba(255,255,255,.68);box-shadow:0 0 0 19px rgba(255,255,255,.16);display:grid;place-items:center;flex:none}
 .brand img{display:block;width:70%;height:70%;object-fit:contain}
 h1{font-size:35.3px;line-height:1;margin:0 0 5px;font-weight:800;letter-spacing:-.7px}
 .subtitle{font-size:19px;line-height:1.25;margin:0 0 20px}
@@ -59,7 +59,7 @@ h1{font-size:35.3px;line-height:1;margin:0 0 5px;font-weight:800;letter-spacing:
 
   <label class="field">
    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="9" r="5.5"/><path d="M3.5 27v-3.2c0-4.2 5.6-6.4 12.5-6.4s12.5 2.2 12.5 6.4V27z"/></svg>
-   <input id="username" type="text" autocomplete="off" placeholder="Số điện thoại/CCCD" aria-label="Số điện thoại hoặc CCCD">
+   <input id="username" type="text" inputmode="numeric" autocomplete="off" placeholder="Số điện thoại/CCCD" aria-label="Số điện thoại hoặc CCCD">
    <button class="action clear-action" id="clearUser" type="button" aria-label="Xóa số điện thoại" hidden>
     <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5" fill="#080b12" stroke="none"/><path d="m11 11 10 10m0-10L11 21" stroke="#fff" stroke-width="2.7"/></svg>
    </button>
