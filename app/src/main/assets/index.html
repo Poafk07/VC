@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="vi">
 <head>
@@ -8,95 +9,406 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icon.png">
 <title>VietSchool</title>
+
 <style>
-:root{--teal:#08777d;--ink:#080b12;--muted:#667187}
-*{box-sizing:border-box}
-html,body{margin:0;width:100%;min-height:100%;font-family:Roboto,"Arial",sans-serif;color:var(--ink)}
-body{min-height:100vh;min-height:100svh;overflow-x:hidden;background:
+:root{
+ --teal:#08777d;
+ --ink:#080b12;
+ --muted:#667187;
+}
+
+*{
+ box-sizing:border-box;
+}
+
+html,body{
+ margin:0;
+ width:100%;
+ min-height:100%;
+ font-family:Roboto,"Arial",sans-serif;
+ color:var(--ink);
+}
+
+body{
+ min-height:100vh;
+ min-height:100svh;
+ overflow-x:hidden;
+ background:
  radial-gradient(ellipse at 4% 0%,rgba(0,112,111,.95),transparent 33%),
  radial-gradient(ellipse at 100% 8%,rgba(255,105,83,.92),transparent 34%),
  radial-gradient(ellipse at 96% 100%,rgba(123,206,199,.75),transparent 34%),
- linear-gradient(145deg,#cbd8e8 10%,#e2eafa 55%,#d9e8ee 100%)}
-.screen{min-height:100vh;min-height:100svh;display:flex;justify-content:center;padding:clamp(10px,2vh,22px) 18px clamp(10px,1.8vh,18px)}
-.content{width:min(100%,440px);display:flex;flex-direction:column;align-items:stretch}
-.brand{width:clamp(88px,17vh,148px);aspect-ratio:1;border-radius:50%;margin:0 auto clamp(8px,1.6vh,15px);background:rgba(255,255,255,.68);box-shadow:0 0 0 10px rgba(255,255,255,.16);display:grid;place-items:center;flex:none}
-.brand img{display:block;width:78%;height:78%;object-fit:contain}
-h1{font-size:clamp(28px,6.4vw,36px);line-height:1.08;margin:0 0 5px;font-weight:800;letter-spacing:-.7px}
-.subtitle{font-size:clamp(16px,4vw,20px);margin:0 0 clamp(12px,2vh,18px)}
-.field{height:clamp(54px,7.2vh,64px);min-height:54px;border:2px solid #fff;border-radius:40px;display:flex;align-items:center;padding:0 16px;gap:13px;margin-bottom:clamp(10px,1.5vh,14px);background:rgba(225,234,248,.35);position:relative;flex:none}
-.field svg{width:27px;height:27px;flex:none;stroke:#090d15;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.field input{border:0;outline:0;background:transparent;min-width:0;flex:1;font-size:16px;color:#090d15;caret-color:#008b80;padding:0}
-.field input::placeholder{color:#68748b;opacity:1}
-.action{border:0;background:transparent;padding:3px;display:grid;place-items:center;cursor:pointer;flex:none}
-.action svg{width:24px;height:24px}
-.linkrow{display:flex;justify-content:flex-end;margin:0 12px clamp(10px,1.7vh,16px)}
-.linkrow button{font-size:15px;font-weight:700;color:#626d82;border:0;background:none;padding:3px}
-.login{height:clamp(56px,7.5vh,66px);min-height:56px;border:0;border-radius:60px;background:var(--teal);color:#fff;font-size:clamp(21px,5.2vw,25px);font-weight:800;box-shadow:0 5px 7px #0002;cursor:pointer;flex:none}
-.login:active{transform:translateY(1px)}
-.version{text-align:center;margin-top:auto;padding-top:clamp(12px,2vh,20px);font-size:14px}
-.demo{font-size:9px;letter-spacing:1px;text-align:center;color:#42536a;margin-top:7px;font-weight:700}
-.toast{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translate(-50%,20px);width:min(90%,440px);background:#18212b;color:#fff;border-radius:14px;padding:13px 16px;text-align:center;font-size:14px;line-height:1.4;box-shadow:0 8px 28px #0003;opacity:0;pointer-events:none;transition:.22s;z-index:5}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-height:650px){.screen{padding-top:7px;padding-bottom:7px}.brand{width:76px;margin-bottom:6px}.subtitle{margin-bottom:8px}.field{height:50px;min-height:50px;margin-bottom:7px}.linkrow{margin-bottom:7px}.login{height:50px;min-height:50px}.version{padding-top:7px}.demo{margin-top:4px}}
+ linear-gradient(145deg,#cbd8e8 10%,#e2eafa 55%,#d9e8ee 100%);
+}
+
+.screen{
+ min-height:100vh;
+ min-height:100svh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ padding:8px 18px;
+}
+
+.content{
+ width:min(100%,440px);
+ display:flex;
+ flex-direction:column;
+ align-items:stretch;
+}
+
+.brand{
+ width:clamp(72px,13vh,112px);
+ aspect-ratio:1;
+ border-radius:50%;
+ margin:0 auto 8px;
+ background:rgba(255,255,255,.68);
+ box-shadow:0 0 0 7px rgba(255,255,255,.16);
+ display:grid;
+ place-items:center;
+ flex:none;
+}
+
+.brand img{
+ display:block;
+ width:78%;
+ height:78%;
+ object-fit:contain;
+}
+
+h1{
+ font-size:30px;
+ line-height:1.08;
+ margin:0 0 4px;
+ font-weight:800;
+ letter-spacing:-.7px;
+}
+
+.subtitle{
+ font-size:16px;
+ margin:0 0 10px;
+}
+
+.field{
+ height:52px;
+ min-height:52px;
+ border:2px solid #fff;
+ border-radius:40px;
+ display:flex;
+ align-items:center;
+ padding:0 14px;
+ gap:11px;
+ margin-bottom:9px;
+ background:rgba(225,234,248,.35);
+ position:relative;
+ flex:none;
+}
+
+.field svg{
+ width:25px;
+ height:25px;
+ flex:none;
+ stroke:#090d15;
+ stroke-width:1.8;
+ fill:none;
+ stroke-linecap:round;
+ stroke-linejoin:round;
+}
+
+.field input{
+ border:0;
+ outline:0;
+ background:transparent;
+ min-width:0;
+ flex:1;
+ font-size:16px;
+ color:#090d15;
+ caret-color:#008b80;
+ padding:0;
+}
+
+.field input::placeholder{
+ color:#68748b;
+ opacity:1;
+}
+
+.action{
+ border:0;
+ background:transparent;
+ padding:3px;
+ display:grid;
+ place-items:center;
+ cursor:pointer;
+ flex:none;
+}
+
+.action svg{
+ width:23px;
+ height:23px;
+}
+
+.linkrow{
+ display:flex;
+ justify-content:flex-end;
+ margin:0 12px 8px;
+}
+
+.linkrow button{
+ font-size:14px;
+ font-weight:700;
+ color:#626d82;
+ border:0;
+ background:none;
+ padding:3px;
+}
+
+.login{
+ height:54px;
+ min-height:54px;
+ border:0;
+ border-radius:60px;
+ background:var(--teal);
+ color:#fff;
+ font-size:22px;
+ font-weight:800;
+ box-shadow:0 5px 7px #0002;
+ cursor:pointer;
+ flex:none;
+}
+
+.login:active{
+ transform:translateY(1px);
+}
+
+.version{
+ text-align:center;
+ margin-top:10px;
+ padding-top:0;
+ font-size:13px;
+}
+
+.demo{
+ font-size:9px;
+ letter-spacing:1px;
+ text-align:center;
+ color:#42536a;
+ margin-top:5px;
+ font-weight:700;
+}
+
+.toast{
+ position:fixed;
+ left:50%;
+ bottom:max(14px,env(safe-area-inset-bottom));
+ transform:translate(-50%,20px);
+ width:min(90%,440px);
+ background:#18212b;
+ color:#fff;
+ border-radius:14px;
+ padding:13px 16px;
+ text-align:center;
+ font-size:14px;
+ line-height:1.4;
+ box-shadow:0 8px 28px #0003;
+ opacity:0;
+ pointer-events:none;
+ transition:.22s;
+ z-index:5;
+}
+
+.toast.show{
+ opacity:1;
+ transform:translate(-50%,0);
+}
+
+/* Màn hình điện thoại thấp */
+@media(max-height:650px){
+ .screen{
+  padding:5px 14px;
+ }
+ .brand{
+  width:68px;
+  margin-bottom:5px;
+ }
+ h1{
+  font-size:27px;
+ }
+ .subtitle{
+  margin-bottom:7px;
+ }
+ .field{
+  height:46px;
+  min-height:46px;
+  margin-bottom:6px;
+ }
+ .linkrow{
+  margin-bottom:5px;
+ }
+ .login{
+  height:48px;
+  min-height:48px;
+ }
+ .version{
+  margin-top:7px;
+ }
+ .demo{
+  margin-top:3px;
+ }
+}
 </style>
 </head>
+
 <body>
+
 <main class="screen">
  <section class="content" aria-label="VietSchool demo login">
-  <div class="brand"><img src="icon.png" alt="Biểu tượng VietSchool"></div>
+
+  <div class="brand">
+   <img src="assets/icon.png" alt="Biểu tượng VietSchool">
+  </div>
+
   <h1>Đăng nhập</h1>
   <p class="subtitle">Hãy đăng nhập để tiếp tục</p>
 
   <label class="field">
-   <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="9" r="5.5"/><path d="M3.5 27v-3.2c0-4.2 5.6-6.4 12.5-6.4s12.5 2.2 12.5 6.4V27z"/></svg>
-   <input id="username" type="text" inputmode="numeric" autocomplete="off" placeholder="Số điện thoại/CCCD" aria-label="Số điện thoại hoặc CCCD">
-   <button class="action" id="clearUser" aria-label="Xóa tài khoản" hidden>
-    <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="13" fill="#080b12" stroke="none"/><path d="m11 11 10 10m0-10L11 21" stroke="#fff" stroke-width="3"/></svg>
+   <svg viewBox="0 0 32 32" aria-hidden="true">
+    <circle cx="16" cy="9" r="5.5"/>
+    <path d="M3.5 27v-3.2c0-4.2 5.6-6.4 12.5-6.4s12.5 2.2 12.5 6.4V27z"/>
+   </svg>
+
+   <input id="username" type="text" inputmode="numeric"
+    autocomplete="off" placeholder="Số điện thoại/CCCD"
+    aria-label="Số điện thoại hoặc CCCD">
+
+   <button class="action" id="clearUser"
+    aria-label="Xóa tài khoản" hidden>
+    <svg viewBox="0 0 32 32">
+     <circle cx="16" cy="16" r="13" fill="#080b12" stroke="none"/>
+     <path d="m11 11 10 10m0-10L11 21"
+      stroke="#fff" stroke-width="3"/>
+    </svg>
    </button>
   </label>
 
   <label class="field">
-   <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4.5" y="13" width="23" height="17" rx="3"/><path d="M9 13V9a7 7 0 0 1 14 0v4"/><circle cx="16" cy="21" r="1.5" fill="#090d15"/></svg>
-   <input id="password" type="password" autocomplete="off" placeholder="Password" aria-label="Mật khẩu">
-   <button class="action" id="clearPass" aria-label="Xóa mật khẩu" hidden>
-    <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="13" fill="#080b12" stroke="none"/><path d="m11 11 10 10m0-10L11 21" stroke="#fff" stroke-width="3"/></svg>
+   <svg viewBox="0 0 32 32" aria-hidden="true">
+    <rect x="4.5" y="13" width="23" height="17" rx="3"/>
+    <path d="M9 13V9a7 7 0 0 1 14 0v4"/>
+    <circle cx="16" cy="21" r="1.5" fill="#090d15"/>
+   </svg>
+
+   <input id="password" type="password"
+    autocomplete="off" placeholder="Password"
+    aria-label="Mật khẩu">
+
+   <button class="action" id="clearPass"
+    aria-label="Xóa mật khẩu" hidden>
+    <svg viewBox="0 0 32 32">
+     <circle cx="16" cy="16" r="13" fill="#080b12" stroke="none"/>
+     <path d="m11 11 10 10m0-10L11 21"
+      stroke="#fff" stroke-width="3"/>
+    </svg>
    </button>
-   <button class="action" id="togglePass" aria-label="Hiện hoặc ẩn mật khẩu">
-    <svg id="eyeIcon" viewBox="0 0 32 32"><path d="M2.5 16s4.8-8 13.5-8 13.5 8 13.5 8-4.8 8-13.5 8S2.5 16 2.5 16Z"/><circle cx="16" cy="16" r="3.5"/><path d="M4 4 28 28"/></svg>
+
+   <button class="action" id="togglePass"
+    aria-label="Hiện hoặc ẩn mật khẩu">
+    <svg id="eyeIcon" viewBox="0 0 32 32">
+     <path d="M2.5 16s4.8-8 13.5-8 13.5 8 13.5 8-4.8 8-13.5 8S2.5 16 2.5 16Z"/>
+     <circle cx="16" cy="16" r="3.5"/>
+     <path d="M4 4 28 28"/>
+    </svg>
    </button>
   </label>
 
-  <div class="linkrow"><button id="forgot" type="button">Quên mật khẩu</button></div>
-  <button class="login" id="login" type="button">Đăng Nhập</button>
+  <div class="linkrow">
+   <button id="forgot" type="button">Quên mật khẩu</button>
+  </div>
+
+  <button class="login" id="login" type="button">
+   Đăng Nhập
+  </button>
+
   <div class="version">Phiên bản: 570</div>
-  <div class="demo">BẢN MÔ PHỎNG • KHÔNG PHẢI ỨNG DỤNG CHÍNH THỨC</div>
+
  </section>
 </main>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <script>
-const user=document.getElementById('username'), pass=document.getElementById('password');
-const cu=document.getElementById('clearUser'), cp=document.getElementById('clearPass');
+const user=document.getElementById('username');
+const pass=document.getElementById('password');
+const cu=document.getElementById('clearUser');
+const cp=document.getElementById('clearPass');
 const toast=document.getElementById('toast');
+
 let toastTimer;
-function sync(){cu.hidden=!user.value;cp.hidden=!pass.value}
-user.addEventListener('input',sync);pass.addEventListener('input',sync);
-cu.onclick=()=>{user.value='';user.focus();sync()};
-cp.onclick=()=>{pass.value='';pass.focus();sync()};
+
+function sync(){
+ cu.hidden=!user.value;
+ cp.hidden=!pass.value;
+}
+
+user.addEventListener('input',sync);
+pass.addEventListener('input',sync);
+
+cu.onclick=()=>{
+ user.value='';
+ user.focus();
+ sync();
+};
+
+cp.onclick=()=>{
+ pass.value='';
+ pass.focus();
+ sync();
+};
+
 document.getElementById('togglePass').onclick=()=>{
  pass.type=pass.type==='password'?'text':'password';
- document.getElementById('eyeIcon').innerHTML=pass.type==='text'
+
+ document.getElementById('eyeIcon').innerHTML=
+ pass.type==='text'
  ? '<path d="M2.5 16s4.8-8 13.5-8 13.5 8 13.5 8-4.8 8-13.5 8S2.5 16 2.5 16Z"/><circle cx="16" cy="16" r="3.5"/>'
  : '<path d="M2.5 16s4.8-8 13.5-8 13.5 8 13.5 8-4.8 8-13.5 8S2.5 16 2.5 16Z"/><circle cx="16" cy="16" r="3.5"/><path d="M4 4 28 28"/>';
 };
-function message(s){toast.textContent=s;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),3200)}
-function login(){
- // Offline-only demonstration. Values are checked locally and never transmitted or saved.
- if(user.value==='0779870894' && pass.value==='123') message('Tài khoản đã được đăng nhập trên một thiết bị khác');
- else message('Tài khoản không tồn tại');
+
+function message(s){
+ toast.textContent=s;
+ toast.classList.add('show');
+ clearTimeout(toastTimer);
+ toastTimer=setTimeout(
+  ()=>toast.classList.remove('show'),3200
+ );
 }
+
+function login(){
+ // Bản demo ngoại tuyến, không gửi hoặc lưu thông tin.
+ if(user.value==='0779870894' && pass.value==='123'){
+  message('Tài khoản đã được đăng nhập trên một thiết bị khác');
+ }else{
+  message('Tài khoản không tồn tại');
+ }
+}
+
 document.getElementById('login').onclick=login;
-[user,pass].forEach(el=>el.addEventListener('keydown',e=>{if(e.key==='Enter')login()}));
-document.getElementById('forgot').onclick=()=>message('Chức năng này chưa có trong bản mô phỏng');
-if('serviceWorker' in navigator) window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+
+[user,pass].forEach(el=>{
+ el.addEventListener('keydown',e=>{
+  if(e.key==='Enter')login();
+ });
+});
+
+document.getElementById('forgot').onclick=()=>{
+ message('Chức năng này chưa có trong bản mô phỏng');
+};
+
+if('serviceWorker' in navigator){
+ window.addEventListener('load',()=>{
+  navigator.serviceWorker.register('./sw.js').catch(()=>{});
+ });
+}
 </script>
-</body></html>
+
+</body>
+</html>
+
