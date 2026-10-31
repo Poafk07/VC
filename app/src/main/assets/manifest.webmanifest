@@ -1,0 +1,16 @@
+{
+  "name": "VietSchool Demo",
+  "short_name": "VietSchool",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#dce6f4",
+  "theme_color": "#08777d",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
