@@ -1,4 +1,4 @@
-```java
+
 package com.example.vietschool;
 
 import android.app.Activity;
@@ -10,6 +10,7 @@ import android.view.Window;
 import android.view.WindowManager;
 
 public class MainActivity extends Activity {
+
     private WebView webView;
 
     @Override
@@ -18,8 +19,13 @@ public class MainActivity extends Activity {
 
         Window window = getWindow();
 
-        window.setStatusBarColor(android.graphics.Color.rgb(8, 119, 125));
-        window.setNavigationBarColor(android.graphics.Color.rgb(8, 119, 125));
+        window.setStatusBarColor(
+            android.graphics.Color.rgb(8, 119, 125)
+        );
+
+        window.setNavigationBarColor(
+            android.graphics.Color.rgb(8, 119, 125)
+        );
 
         // Không thu nhỏ giao diện khi bàn phím xuất hiện
         window.setSoftInputMode(
@@ -27,7 +33,10 @@ public class MainActivity extends Activity {
         );
 
         webView = new WebView(this);
-        webView.setBackgroundColor(android.graphics.Color.rgb(220, 230, 244));
+
+        webView.setBackgroundColor(
+            android.graphics.Color.rgb(220, 230, 244)
+        );
 
         webView.getSettings().setJavaScriptEnabled(true);
         webView.getSettings().setDomStorageEnabled(true);
@@ -54,7 +63,8 @@ public class MainActivity extends Activity {
         if (webView != null) {
             webView.destroy();
         }
+
         super.onDestroy();
     }
 }
-```
+
